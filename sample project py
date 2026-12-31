@@ -1,1 +1,3 @@
 print(HELLO WORLD!)
+
+echo "This is my first project" 
